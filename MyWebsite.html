@@ -1,0 +1,64 @@
+<html>
+    <head>
+        <title>
+            My Website
+        </title>
+        <style>
+            body
+            {
+             background-color: rgb(169, 243, 238);
+             margin: 10px;
+             font-family: Georgia, 'Times New Roman', Times, serif;
+            }
+            .topnav
+            {
+                overflow: hidden;
+                background-color: black;
+            }
+            .topnav a
+            {
+                float: left;
+                color: rgb(111, 221, 226);
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-size: 17px;
+            }
+            .topnav a:hover
+            {
+                background-color: rgb(115, 222, 192);
+                color: rgb(7, 149, 50);
+            }
+            .topnav a:active
+            {
+                background-color: rgb(13, 199, 137);
+                color: rgb(27, 151, 228);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Gallery</a>
+        </div>
+        <div class="carousel-container">
+         <img class="myslides" src="egypt.jpeg" height="300" width="300">
+         <img class="myslides" src="collosuemnew.jpeg" height="300" width="300">
+        </div>
+        <script>
+            var index = 0;
+            function carousel(){
+                var i;
+                var x = document.getElementsByClassName("myslides");
+                for (i = 0; i < x.length i++)
+               {
+                 x[i].style.display = "none";
+               }
+             x[i].style.display = "none" ;
+               
+            }
+        </script>
+    </body>
+</html>
